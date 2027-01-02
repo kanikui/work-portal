@@ -33,6 +33,10 @@
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v3.5M12 18.5V22M2 12h3.5M18.5 12H22" />
             <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" />
         </svg>`,
+        book: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 016.5 3H12v17H6.5A2.5 2.5 0 004 22V5.5z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20 5.5A2.5 2.5 0 0017.5 3H12v17h5.5A2.5 2.5 0 0120 22V5.5z" />
+        </svg>`,
         chart: `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M7 15l4-4 3 3 5-6" />
         </svg>`,

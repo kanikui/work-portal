@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>環境基準リファレンス（鹿児島県対応版）</title>
+  <meta name="description" content="水質・大気・騒音・振動・悪臭・土壌・底質・産業廃棄物の主要環境基準と鹿児島県全43市町村の規制方式・窓口を横断検索できる静的リファレンス。" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">環</span>
+          <div>
+            <h1 id="site-title">環境基準リファレンス（鹿児島県対応版）</h1>
+            <p class="brand-sub" id="site-subtitle">水質・大気・騒音・振動・悪臭・土壌・底質・産業廃棄物 ／ 静的データベース</p>
+          </div>
+        </div>
+        <div class="meta-pills">
+          <span class="meta-pill" id="last-checked-pill">確認日: —</span>
+          <span class="meta-pill meta-pill-muted">対象: 鹿児島県 全43市町村</span>
+          <a href="../index.html" class="portal-back-link">&larr; ポータルへ戻る</a>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="横断検索：物質名・法令・用途（例：六価クロム、PFOS、大腸菌、アンモニア、臭気指数）"
+            aria-label="全分野横断検索"
+            autocomplete="off"
+          />
+          <button type="button" id="search-clear" class="icon-clear" aria-label="検索をクリア" hidden>×</button>
+        </div>
+
+        <div class="city-selector">
+          <label for="city-select" class="sr-only">鹿児島県 市町村を選択</label>
+          <span class="city-label" aria-hidden="true">地域</span>
+          <select id="city-select" aria-label="鹿児島県 市町村を選択">
+            <option value="">鹿児島県全域（国＋県条例＋主要市）</option>
+          </select>
+        </div>
+      </div>
+
+      <nav class="category-nav" id="category-nav" aria-label="環境分野ナビゲーション"></nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section id="city-banner" class="city-banner" hidden aria-live="polite"></section>
+
+    <section class="toolbar" aria-label="絞り込みと件数">
+      <div class="status-filters" id="status-filters"></div>
+      <div class="toolbar-right">
+        <label class="toggle-other-cities" id="toggle-other-cities-wrap" hidden>
+          <input type="checkbox" id="toggle-other-cities" />
+          <span>他市町村の詳細基準も表示</span>
+        </label>
+        <div class="result-summary" id="result-summary">— 件表示</div>
+      </div>
+    </section>
+
+    <section id="municipality-directory-wrap" class="muni-directory-wrap" hidden></section>
+
+    <section id="standards-list" class="standards-list" aria-live="polite"></section>
+
+    <section id="empty-state" class="empty-state" hidden>
+      <p class="empty-title">条件に一致する基準が見つかりませんでした</p>
+      <p class="empty-sub">キーワードを変更するか、分野タブ・鮮度フィルタ・地域選択を解除してお試しください。</p>
+      <button type="button" id="reset-filters-btn" class="btn-secondary">絞り込みをリセット</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        <strong>ご利用上の注意：</strong>
+        本サイトは個人・社内確認用のリファレンスです。実務上の届出・適合判定にあたっては、必ずe-Gov法令検索、環境省、鹿児島県および各市町村の最新公式情報・条例原文をご確認ください。
+      </p>
+      <p class="footer-meta">
+        水質・大気・騒音・振動・悪臭・土壌・底質・産業廃棄物 ／ 鹿児島県・各市町村対応 ／
+        <span id="footer-checked">最終確認日: 2026-12-28</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- データファイル（file:// 直開き・静的配信の両方に対応） -->
+  <script src="data/meta.js"></script>
+  <script src="data/municipalities.js"></script>
+  <script src="data/standards_water.js"></script>
+  <script src="data/standards_air_noise_odor.js"></script>
+  <script src="data/standards_soil_sediment_waste.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

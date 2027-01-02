@@ -32,6 +32,8 @@
     --accent-violet-soft: #ede9fe;
     --accent-teal: #0d9488;
     --accent-teal-soft: #ccfbf1;
+    --accent-marine: #0f4c5c;
+    --accent-marine-soft: #e6f2f5;
 
     /* Shadows & Radius */
     --radius-lg: 18px;
@@ -527,6 +529,7 @@ body {
 .accent-rose    { --tile-accent: var(--accent-rose);    --tile-soft: var(--accent-rose-soft); }
 .accent-violet  { --tile-accent: var(--accent-violet);  --tile-soft: var(--accent-violet-soft); }
 .accent-teal    { --tile-accent: var(--accent-teal);    --tile-soft: var(--accent-teal-soft); }
+.accent-marine  { --tile-accent: var(--accent-marine);  --tile-soft: var(--accent-marine-soft); }
 
 .tile-top {
     display: flex;

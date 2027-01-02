@@ -5,8 +5,8 @@
 //   1. 下の「予備リンク」の enabled を true に変更します。
 //   2. title（表示名）、category（カテゴリ）、description（説明）、
 //      url（リンク先パスまたはURL）を書き換えます。
-//   3. icon（wave / noise / vibration / chalkboard / notebook / camera / gps / chart / map / doc / tool / link）と
-//      accent（ocean / indigo / amber / emerald / rose / violet / teal）を好みで選びます。
+//   3. icon（wave / noise / vibration / chalkboard / notebook / camera / gps / book / chart / map / doc / tool / link）と
+//      accent（ocean / indigo / amber / emerald / rose / violet / teal / marine）を好みで選びます。
 //   4. 外部サイトなど別タブで開きたい場合は newTab: true にします。
 //   5. 枠を増やしたい場合は、{ ... } のブロックをコピーして追加できます。
 // ============================================================
@@ -18,7 +18,7 @@ const PORTAL_CONFIG = {
 };
 
 const PORTAL_TOOLS = [
-    // --- 現在利用可能なツール (7件) ---
+    // --- 現在利用可能なツール (8件) ---
     {
         id: 'tidedata',
         enabled: true,
@@ -96,8 +96,19 @@ const PORTAL_TOOLS = [
         accent: 'teal',
         newTab: false
     },
+    {
+        id: 'env-standard',
+        enabled: true,
+        category: '法令・基準',
+        title: '環境基準リファレンス',
+        description: '水質・大気・騒音・振動・悪臭・土壌・底質・産廃の主要基準と、鹿児島県全43市町村の規制方式・窓口を横断検索できます。',
+        url: 'EnvironmentStandard/index.html',
+        icon: 'book',
+        accent: 'marine',
+        newTab: false
+    },
 
-    // --- 予備用リンク枠 (今後のツール追加用・3枠) ---
+    // --- 予備用リンク枠 (今後のツール追加用・2枠) ---
     {
         id: 'reserve-1',
         enabled: false,
@@ -105,8 +116,8 @@ const PORTAL_TOOLS = [
         title: '予備リンク 1',
         description: '新しいツールを追加する際に使用できます。（portal-config.js で設定）',
         url: '#',
-        icon: 'chart',
-        accent: 'ocean',
+        icon: 'map',
+        accent: 'indigo',
         newTab: false
     },
     {
@@ -114,17 +125,6 @@ const PORTAL_TOOLS = [
         enabled: false,
         category: '予備枠 2',
         title: '予備リンク 2',
-        description: '新しいツールを追加する際に使用できます。（portal-config.js で設定）',
-        url: '#',
-        icon: 'map',
-        accent: 'indigo',
-        newTab: false
-    },
-    {
-        id: 'reserve-3',
-        enabled: false,
-        category: '予備枠 3',
-        title: '予備リンク 3',
         description: '新しいツールを追加する際に使用できます。（portal-config.js で設定）',
         url: '#',
         icon: 'link',
